@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --mostrando: #f0eae4;
+  --esperando: #fafafa;
+  --flotando: #e8dfd6;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  background: #e8d7ea;
+color: #191970;
+}
+
+body.primeraInterior{
+  color: #004080;     
+  background: #eef6ff;
+}
+
+body.segundaInterior{
+  background-color: #FFF8DC;
+  color: #5A4A00;
+}
+
+h1 {
+  font-family: "Chelsea Market", system-ui;
+  font-size: 3rem;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: 400;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#bloque {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(calc(90% - 2rem), 500px);
+    height:auto;
+    padding: 1rem;
+    margin: auto;
+    background: white;
+    border-radius: .5rem;
+    z-index: 9999;
+}
+
+p{
+  padding:0.5rem 0;
+}
+
+nav{
+  margin:1rem 0;  
+}
+
+nav a{
+  line-height: 1;
+  text-decoration: none;
+  color:black;
+  margin:0 1rem 0 0;
+  padding:0.3rem 1rem;
+  background:var(--esperando);
+  border-radius: .6rem;
+  transition:all ease .75s;
+}
+
+nav a:hover{
+  color: white;
+  background: var(--flotando);  
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25); /*profe esto lo usé como efecto de sombra de la clase pasada y que se viera más choro */
+  transform: translateY(-2px); 
+  transition: all ease .25s;  
+}
+
+
+nav a.active{
+  color:black;
+  background:var(--mostrando);
+}
+
+
+img.perfil {
+  width: 180px;        
+  height: 180px;        
+  object-fit: cover;   
+  border-radius: 50%;  
+  display: block;      
+  margin: 0 auto 1rem; 
+}
+
